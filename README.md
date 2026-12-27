@@ -1,6 +1,8 @@
 # Circuit Training Timer v2.1
 Modernization of Jesus Rodriguez's 2023 Circuit-Training-Timer project. The original version remains available in Git history (commit ec9fe6b).
 
+**[Try the live demo](https://circuit-interval-trainer-jesus.amberbookmark4096.chatgpt.site/)**
+
 ## Features
 - Responsive custom interval builder with exercise colors, ordering, rounds and preparation
 - Circuit, Tabata, EMOM (fixed work/rest split) and AMRAP (time cap) presets
@@ -25,5 +27,5 @@ Open http://localhost:8080. Deploy the root files to an HTTPS static host or Git
 ## Technical design
 timer.js contains pure functions for generating phases and calculating positions from elapsed time. app.js controls the view and persistence. The timer does not decrement a counter per tick; it computes elapsed time from performance.now() to limit interval drift. Tests cover timing boundaries, validation, work time, routine import/export and history aggregation. The original workout history may contain planned rather than measured duration; new records track actual elapsed timer time. Screen-wake and native fullscreen availability depend on device/browser support. Browser and offline installation validation should be repeated on target devices.
 
-## GitHub
-Review the proposed changes, run the tests, and check the interface and offline installation on your target browser before merging.
+## Development
+Run the test suite and check the interface and offline installation on target browsers before submitting changes. Version 2.1 was developed with AI assistance.
